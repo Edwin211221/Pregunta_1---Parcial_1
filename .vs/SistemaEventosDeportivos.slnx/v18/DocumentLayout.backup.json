@@ -1,0 +1,276 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\models\\participantemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:models\\participantemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\models\\inscripcionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:models\\inscripcionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\models\\eventomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:models\\eventomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\controllers\\participantemodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:controllers\\participantemodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\controllers\\inscripcionmodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:controllers\\inscripcionmodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\controllers\\eventomodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:controllers\\eventomodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Migrations\\20260605063851_TablaInscripciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260605063851_TablaInscripciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\views\\participantemodels\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:views\\participantemodels\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\views\\participantemodels\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:views\\participantemodels\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Migrations\\20260605045143_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260605045143_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|c:\\users\\asus vivobook\\desktop\\the batman files\\uniandes\\sexto semestre\\primera fase\\aplicaciones web\\semana_3\\sistemaeventosdeportivos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1000821-8ADA-4040-813D-69533EA25EA0}|SistemaEventosDeportivos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ParticipanteModelsController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Controllers\\ParticipanteModelsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ParticipanteModelsController.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Controllers\\ParticipanteModelsController.cs",
+              "RelativeToolTip": "Controllers\\ParticipanteModelsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T06:05:03.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventoModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Models\\EventoModel.cs",
+              "RelativeDocumentMoniker": "Models\\EventoModel.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Models\\EventoModel.cs",
+              "RelativeToolTip": "Models\\EventoModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T04:21:18.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InscripcionModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Models\\InscripcionModel.cs",
+              "RelativeDocumentMoniker": "Models\\InscripcionModel.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Models\\InscripcionModel.cs",
+              "RelativeToolTip": "Models\\InscripcionModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T06:35:16.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ParticipanteModel.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Models\\ParticipanteModel.cs",
+              "RelativeDocumentMoniker": "Models\\ParticipanteModel.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Models\\ParticipanteModel.cs",
+              "RelativeToolTip": "Models\\ParticipanteModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T04:21:50.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InscripcionModelsController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Controllers\\InscripcionModelsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InscripcionModelsController.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Controllers\\InscripcionModelsController.cs",
+              "RelativeToolTip": "Controllers\\InscripcionModelsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T06:40:42.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T05:38:24.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventoModelsController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Controllers\\EventoModelsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventoModelsController.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Controllers\\EventoModelsController.cs",
+              "RelativeToolTip": "Controllers\\EventoModelsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T04:46:16.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260605063851_TablaInscripciones.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Migrations\\20260605063851_TablaInscripciones.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260605063851_TablaInscripciones.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Migrations\\20260605063851_TablaInscripciones.cs",
+              "RelativeToolTip": "Migrations\\20260605063851_TablaInscripciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T06:38:51.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T04:20:44.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Views\\ParticipanteModels\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\ParticipanteModels\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Views\\ParticipanteModels\\Create.cshtml",
+              "RelativeToolTip": "Views\\ParticipanteModels\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T06:13:26.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Views\\ParticipanteModels\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ParticipanteModels\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Views\\ParticipanteModels\\Index.cshtml",
+              "RelativeToolTip": "Views\\ParticipanteModels\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-05T06:14:16.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260605045143_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Migrations\\20260605045143_Inicial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260605045143_Inicial.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Migrations\\20260605045143_Inicial.cs",
+              "RelativeToolTip": "Migrations\\20260605045143_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T04:51:43.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-05T04:52:30.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ASUS VIVOBOOK\\Desktop\\THE BATMAN FILES\\UNIANDES\\SEXTO SEMESTRE\\PRIMERA FASE\\APLICACIONES WEB\\Semana_3\\SistemaEventosDeportivos\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T04:37:24.758Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
